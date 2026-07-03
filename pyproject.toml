@@ -1,0 +1,38 @@
+[project]
+name = "dengue-insights-data-analytics"
+version = "0.1.0"
+description = "Pipeline de dados para investigar dengue, clima, saneamento e pressao urbana nas capitais brasileiras"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "pandas>=2.2,<3.0",
+  "numpy>=2.0",
+  "requests>=2.32",
+  "SQLAlchemy>=2.0",
+  "scikit-learn>=1.5",
+  "matplotlib>=3.9",
+  "seaborn>=0.13",
+  "python-dotenv>=1.0",
+  "pytest>=8.3",
+  "ruff>=0.6",
+]
+
+[project.optional-dependencies]
+postgres = [
+  "psycopg[binary]>=3.2",
+]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+extend-exclude = ["data", "models", "reports", "deliverables"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
