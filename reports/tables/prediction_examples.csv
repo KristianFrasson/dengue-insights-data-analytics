@@ -1,0 +1,3 @@
+tipo,municipio,uf,week_start,casos_next_week,previsto,erro_abs
+linha_real_teste,Teresina,PI,2026-01-25,110.0,109.87355037348266,0.12644962651734204
+cenario_simulado,perfil sintetico,AC,,,149.7231413419913,

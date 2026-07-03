@@ -1,0 +1,57 @@
+{
+  "generated_at": "2026-07-02T19:39:35.474158",
+  "period_label": "2022-2026 parcial (ate 21/06/2026)",
+  "start_year": 2022,
+  "requested_end_year": 2026,
+  "analysis_cutoff_week_start": "2026-06-21",
+  "analysis_cutoff_week_end": "2026-06-27",
+  "training_cutoff_week_start": "2026-06-14",
+  "latest_weather_available_date": "2026-07-01",
+  "rows": 6318,
+  "columns": 97,
+  "municipalities": 27,
+  "model_metrics": [
+    {
+      "cenario": "Baseline atual",
+      "mse": 274400.51207514934,
+      "rmse": 523.8325229261251,
+      "mae": 213.2213002888688,
+      "r2": 0.30713547230128524,
+      "n_features": 33,
+      "n_train": 5022,
+      "n_test": 1269,
+      "split_week": "2025-07-20",
+      "delta_rmse_vs_baseline_pct": 0.0,
+      "delta_mae_vs_baseline_pct": 0.0
+    },
+    {
+      "cenario": "Operacional enriquecido",
+      "mse": 591333.7901105902,
+      "rmse": 768.9823080608488,
+      "mae": 258.3744205034365,
+      "r2": -0.4931247908351484,
+      "n_features": 46,
+      "n_train": 5022,
+      "n_test": 1269,
+      "split_week": "2025-07-20",
+      "delta_rmse_vs_baseline_pct": 46.799267782251974,
+      "delta_mae_vs_baseline_pct": 21.176646119967838
+    },
+    {
+      "cenario": "Explicativo sem memoria forte",
+      "mse": 3962035.7476008777,
+      "rmse": 1990.4863093226434,
+      "mae": 605.0070597638169,
+      "r2": -9.004186968263014,
+      "n_features": 68,
+      "n_train": 5022,
+      "n_test": 1269,
+      "split_week": "2025-07-20",
+      "delta_rmse_vs_baseline_pct": 279.9852476138365,
+      "delta_mae_vs_baseline_pct": 183.74606990209844
+    }
+  ],
+  "final_dataset_path": "C:\\Users\\krist\\Documents\\Analise-Dados-SUS-Dengue\\data\\processed\\dengue_dataset_final.csv",
+  "figures_dir": "C:\\Users\\krist\\Documents\\Analise-Dados-SUS-Dengue\\reports\\figures",
+  "tables_dir": "C:\\Users\\krist\\Documents\\Analise-Dados-SUS-Dengue\\reports\\tables"
+}

@@ -1,0 +1,15 @@
+family,importance,cenario
+memoria_epidemiologica,0.5266478383178084,Baseline atual
+clima,0.3333603583777771,Baseline atual
+pressao_urbana,0.07509293879816414,Baseline atual
+vulnerabilidade_social,0.039601444436659985,Baseline atual
+saneamento_e_entorno,0.02529742006959046,Baseline atual
+memoria_epidemiologica,0.46156070905100277,Operacional enriquecido
+clima,0.38003654681207627,Operacional enriquecido
+pressao_urbana,0.07018471124634011,Operacional enriquecido
+vulnerabilidade_social,0.06961010479847621,Operacional enriquecido
+saneamento_e_entorno,0.018607928092104514,Operacional enriquecido
+clima,0.7880586149650439,Explicativo sem memoria forte
+pressao_urbana,0.1392494382975489,Explicativo sem memoria forte
+saneamento_e_entorno,0.04027702817046706,Explicativo sem memoria forte
+vulnerabilidade_social,0.03241491856694008,Explicativo sem memoria forte
